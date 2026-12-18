@@ -14,8 +14,8 @@ layers:
   - A
   - S
   - {t: D, h: NUM}
-  - F
-  - G
+  - {t: F, h: LANGUAGE 2}
+  - {t: G, h: LANGUAGE 1}
   - Gui+PP
   - {t: SCROLL, h: toggle}
   - H
@@ -28,8 +28,8 @@ layers:
   - {t: C, h: ARROW}
   - {t: V, h: Ctl+B}
   - B
+  - {t: SCROLL, h: toggle}
   - DEL
-  - BACKSPACE
   - N
   - M
   - {t: ',', h: APP}
@@ -41,21 +41,21 @@ layers:
   - LALT
   - LSHFT
   - {t: SPACE, h: FUNCTION}
-  - {t: Sft+SPACE, h: LSHFT}
-  - {t: TAB, h: RALT}
+  - {t: TAB, h: LCTRL}
+  - {t: Ctl+SPACE, h: (RALT)}
   - BACKSPACE
   FUNCTION:
-  - '`'
+  - Sft+2
   - '7'
   - '8'
   - '9'
-  - DEL
+  - .
   - ESCAPE
   - HOME
   - UP ARROW
   - END
   - DELETE
-  - {t: Ctl+X, h: LCTRL}
+  - {t: Ctl+X, h: (LCTRL)}
   - '4'
   - '5'
   - '6'
@@ -67,11 +67,11 @@ layers:
   - DOWN ARROW
   - RIGHT ARROW
   - {t: ▽, type: trans}
-  - {t: Ctl+C, h: LSHFT}
+  - {t: Ctl+C, h: (LSHFT)}
   - '1'
   - '2'
   - '3'
-  - ENTER
+  - ','
   - Gui+Sft+S
   - {t: ▽, type: trans}
   - '['
@@ -80,8 +80,8 @@ layers:
   - F10
   - {t: ▽, type: trans}
   - Ctl+V
-  - '0'
-  - .
+  - {t: ▽, type: trans}
+  - F4
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
@@ -129,8 +129,8 @@ layers:
   - Ctl+0
   - Ctl+-
   - Ctl+Sft+;
-  - {t: Ctl+C, h: Ctl+X}
-  - {t: Ctl+V, h: Alt+Ctl+V}
+  - {t: Ctl+C, h: (LC(X))}
+  - {t: Ctl+V, h: (LA(LC(V)))}
   - {t: ▽, type: trans}
   ARROW:
   - Ctl+1
@@ -200,7 +200,7 @@ layers:
   - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&msc MOVE_X(-10)'
+  - '&msc (MOVE_X(-10))'
   - LALT
   - '&msc MOVE_X(10)'
   - '&alt_D_Enter'
@@ -221,7 +221,7 @@ layers:
   - Ctl+TAB
   - {t: ▽, type: trans}
   SCROLL:
-  - {t: ▽, type: trans}
+  - Sft+2
   - KP 7
   - KP 8
   - KP 9
@@ -231,7 +231,7 @@ layers:
   - '8'
   - '9'
   - .
-  - {t: ▽, type: trans}
+  - Ctl+X
   - KP 4
   - KP 5
   - KP 6
@@ -243,11 +243,11 @@ layers:
   - '5'
   - {t: '6', type: held}
   - '0'
-  - {t: ▽, type: trans}
+  - Ctl+C
   - KP 1
   - KP 2
   - KP 3
-  - ENTER
+  - ','
   - {t: default, h: toggle}
   - {t: ▽, type: trans}
   - ''
@@ -255,12 +255,12 @@ layers:
   - '2'
   - '3'
   - ENTER
+  - Alt+Ctl+Gui+V
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - F4
+  - DEL
+  - BACKSPACE
+  - ENTER
   - '&mkp MB1'
   - '&mkp MB2'
   - {t: ▽, type: trans}

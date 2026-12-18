@@ -191,10 +191,10 @@
 
         default_layer {
             bindings = <
-&kp Q        &kp W        &kp E         &kp R        &kp T                                             &kp Y         &kp U  &kp I            &kp O       &kp P
-&kp A        &kp S        &lt 2 D       &kp F        &kp G      &kp LG(C_PP)      &to 5                &kp H         &kp J  &kp K            &lt 5 L     &mt RCTRL ENTER
-&mt LCTRL Z  &mt LSHFT X  &lt 3 C       &mt LC(B) V  &kp B      &kp DEL           &kp BACKSPACE        &kp N         &kp M  &mt K_APP COMMA  &kp PERIOD  &mt RIGHT_SHIFT FSLH
-&kp ESCAPE   &kp LC(Z)    &kp LEFT_GUI  &kp LALT     &kp LSHFT  &lt 1 SPACE       &mt LSHFT LS(SPACE)  &mt RALT TAB                                      &kp BACKSPACE
+&kp Q        &kp W        &kp E         &kp R             &kp T                                              &kp Y                 &kp U  &kp I            &kp O       &kp P
+&kp A        &kp S        &lt 2 D       &mt LANGUAGE_2 F  &mt LANGUAGE_1 G  &kp LG(C_PP)      &to 5          &kp H                 &kp J  &kp K            &lt 5 L     &mt RCTRL ENTER
+&mt LCTRL Z  &mt LSHFT X  &lt 3 C       &mt LC(B) V       &kp B             &to 5             &kp DEL        &kp N                 &kp M  &mt K_APP COMMA  &kp PERIOD  &mt RIGHT_SHIFT FSLH
+&kp ESCAPE   &kp LC(Z)    &kp LEFT_GUI  &kp LALT          &kp LSHFT         &lt 1 SPACE       &mt LCTRL TAB  &mt (RALT) LC(SPACE)                                      &kp BACKSPACE
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOLUME_DOWN C_VOLUME_UP>;
@@ -202,10 +202,10 @@
 
         FUNCTION {
             bindings = <
-&kp GRAVE        &kp N7  &kp N8   &kp N9  &kp DEL                                     &kp ESCAPE        &kp HOME        &kp UP_ARROW    &kp END          &kp DELETE
-&mt LCTRL LC(X)  &kp N4  &kp N5   &kp N6  &kp NUMBER_0  &none              &none      &kp BACKSPACE     &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans
-&mt LSHFT LC(C)  &kp N1  &kp N2   &kp N3  &kp ENTER     &kp LG(LS(S))      &trans     &kp LEFT_BRACKET  &kp F7          &kp F2          &kp F10          &trans
-&kp LC(V)        &kp N0  &kp DOT  &trans  &trans        &trans             &kp LCTRL  &kp LSHFT                                                          &trans
+&kp LS(NUMBER_2)   &kp N7  &kp N8  &kp N9  &kp DOT                                     &kp ESCAPE        &kp HOME        &kp UP_ARROW    &kp END          &kp DELETE
+&mt (LCTRL) LC(X)  &kp N4  &kp N5  &kp N6  &kp NUMBER_0  &none              &none      &kp BACKSPACE     &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &trans
+&mt (LSHFT) LC(C)  &kp N1  &kp N2  &kp N3  &kp COMMA     &kp LG(LS(S))      &trans     &kp LEFT_BRACKET  &kp F7          &kp F2          &kp F10          &trans
+&kp LC(V)          &trans  &kp F4  &trans  &trans        &trans             &kp LCTRL  &kp LSHFT                                                          &trans
             >;
 
             sensor-bindings = <&inc_dec_kp DOWN_ARROW UP_ARROW>;
@@ -213,10 +213,10 @@
 
         NUM {
             bindings = <
-&trans  &none   &kp UP_ARROW    &kp LA(NUMBER_4)  &kp LA(NUMBER_6)                                         &kp SEMI             &kp SQT     &kp AMPS    &kp LS(N2)           &kp HASH
-&trans  &none   &kp LEFT_ARROW  &kp RIGHT_ARROW   &kp LA(NUMBER_3)  &trans                &none            &kp LS(BACKSPACE)    &kp EXCL    &kp LS(N6)  &kp LS(FSLH)         &trans
-&trans  &none   &kp DOWN_ARROW  &kp LBKT          &kp LA(NUMBER_5)  &kp LG(LS(S))         &trans           &kp LEFT_BRACKET     &kp LS(N4)  &kp PRCNT   &kp INTERNATIONAL_3  &trans
-&trans  &trans  &trans          &kp LC(N0)        &kp LC(MINUS)     &kp LC(LS(SEMI))      &mt LC(X) LC(C)  &mt LA(LC(V)) LC(V)                                               &trans
+&trans  &none   &kp UP_ARROW    &kp LA(NUMBER_4)  &kp LA(NUMBER_6)                                           &kp SEMI               &kp SQT     &kp AMPS    &kp LS(N2)           &kp HASH
+&trans  &none   &kp LEFT_ARROW  &kp RIGHT_ARROW   &kp LA(NUMBER_3)  &trans                &none              &kp LS(BACKSPACE)      &kp EXCL    &kp LS(N6)  &kp LS(FSLH)         &trans
+&trans  &none   &kp DOWN_ARROW  &kp LBKT          &kp LA(NUMBER_5)  &kp LG(LS(S))         &trans             &kp LEFT_BRACKET       &kp LS(N4)  &kp PRCNT   &kp INTERNATIONAL_3  &trans
+&trans  &trans  &trans          &kp LC(N0)        &kp LC(MINUS)     &kp LC(LS(SEMI))      &mt (LC(X)) LC(C)  &mt (LA(LC(V))) LC(V)                                               &trans
             >;
 
             sensor-bindings = <&inc_dec_kp LC(TAB) LC(LS(TAB))>;
@@ -235,10 +235,10 @@
 
         MOUSE {
             bindings = <
-&trans  &kp HOME          &kp UP_ARROW    &kp END          &trans                                            &trans         &trans    &trans  &trans  &trans
-&none   &kp LEFT_ARROW    &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LS(BACKSPACE)  &trans        &none            &kp BACKSPACE  &mkp MB1  &trans  &none   &trans
-&trans  &msc MOVE_X(-10)  &kp LALT        &msc MOVE_X(10)  &alt_D_Enter       &trans        &trans           &trans         &mkp MB2  &trans  &trans  &trans
-&trans  &trans            &trans          &mkp MB3         &mkp MB2           &mkp MB1      &kp LC(LS(TAB))  &kp LC(TAB)                              &trans
+&trans  &kp HOME            &kp UP_ARROW    &kp END          &trans                                            &trans         &trans    &trans  &trans  &trans
+&none   &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LS(BACKSPACE)  &trans        &none            &kp BACKSPACE  &mkp MB1  &trans  &none   &trans
+&trans  &msc (MOVE_X(-10))  &kp LALT        &msc MOVE_X(10)  &alt_D_Enter       &trans        &trans           &trans         &mkp MB2  &trans  &trans  &trans
+&trans  &trans              &trans          &mkp MB3         &mkp MB2           &mkp MB1      &kp LC(LS(TAB))  &kp LC(TAB)                              &trans
             >;
 
             sensor-bindings = <&inc_dec_kp DOWN_ARROW UP_ARROW>;
@@ -246,10 +246,10 @@
 
         SCROLL {
             bindings = <
-&trans  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_DOT                             &kp ESC        &kp N7  &kp N8  &kp N9  &kp DOT
-&trans  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_NUMBER_0  &none       &to 0     &kp BACKSPACE  &kp N4  &kp N5  &kp N6  &kp N0
-&trans  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_N3        &kp ENTER        &to 0       &trans    &none          &kp N1  &kp N2  &kp N3  &kp ENTER
-&trans  &trans           &trans           &trans           &trans           &trans      &mkp MB1  &mkp MB2                               &trans
+&kp LS(NUMBER_2)   &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_DOT                                &kp ESC        &kp N7  &kp N8  &kp N9  &kp DOT
+&kp LC(X)          &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_NUMBER_0  &none          &to 0     &kp BACKSPACE  &kp N4  &kp N5  &kp N6  &kp N0
+&kp LC(C)          &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_N3        &kp COMMA        &to 0          &trans    &none          &kp N1  &kp N2  &kp N3  &kp ENTER
+&kp LA(LC(LG(V)))  &trans           &kp F4           &kp DEL          &kp BACKSPACE    &kp ENTER      &mkp MB1  &mkp MB2                               &trans
             >;
 
             sensor-bindings = <&inc_dec_kp LC(LS(LA(MINUS))) LC(LA(MINUS))>;

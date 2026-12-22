@@ -45,7 +45,7 @@ layers:
   - {t: Ctl+SPACE, h: (RALT)}
   - BACKSPACE
   FUNCTION:
-  - Sft+2
+  - {t: ',', h: Sft+2}
   - '7'
   - '8'
   - '9'
@@ -71,7 +71,7 @@ layers:
   - '1'
   - '2'
   - '3'
-  - ','
+  - BACKSPACE
   - Gui+Sft+S
   - {t: ▽, type: trans}
   - '['
